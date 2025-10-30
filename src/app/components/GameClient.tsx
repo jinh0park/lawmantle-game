@@ -169,11 +169,9 @@ export default function GameClient() {
           <p className="text-lg font-semibold text-gray-800 mt-2 flex items-center justify-center gap-2">
             <span>{correctAnswerName}</span>
             <a
-              href={`https://casenote.kr/%EB%B2%95%EB%A0%B9/${correctAnswerName.replace(
-                / /g,
-                "_"
-              )}`}
-              // TODO: replace ㆍ to · in URL if needed
+              href={`https://casenote.kr/%EB%B2%95%EB%A0%B9/${correctAnswerName
+                .replace(/ㆍ/g, "·")
+                .replace(/ /g, "_")}`}
               target="_blank"
               rel="noopener noreferrer"
               title={`${correctAnswerName} 법령 정보 보기`}
